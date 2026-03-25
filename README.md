@@ -112,9 +112,9 @@ flowchart TD
 
 ```bash
 # Clone repository
-git clone https://github.com/your-username/disaster-management-ai.git
+git clone https://github.com/Lenny-Lewis/Resili-AI.git
 
-cd disaster-management-ai
+cd Resili-AI
 
 # Create virtual environment
 python -m venv venv
